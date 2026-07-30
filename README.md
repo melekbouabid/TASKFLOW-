@@ -183,6 +183,10 @@ Ensure your PostgreSQL database is running and the connection string in `.env` i
 
 **Melek Bouabid**
 
+## Contributors
+
+- **Yosra Gadhgadhi** - gadhgadhiyosra2@gmail.com
+
 ## License
 
 ISC
